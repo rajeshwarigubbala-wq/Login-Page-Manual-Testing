@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|---|
 | TC01 | Valid Login | Enter valid credentials and click Submit | student / Password123 | Login successful | Congratulations student. You successfully logged in! | PASS |
 | TC02 | Invalid Username | Enter wrong username and click Submit | wrongstudent / Password123 | Error message | Your username is invalid! | PASS |
-| TC03 | Invalid Password | Enter correct username and wrong password | student / Wrong123 | Error message | Not Executed | Not Run |
+| TC03 | Invalid Password | Enter correct username and wrong password | student / Wrong123 | Error message | Your password is invalid! | PASS |
 | TC04 | Empty Username | Leave username blank | Blank / Password123 | Validation message | Not Executed | Not Run |
 | TC05 | Empty Password | Leave password blank | student / Blank | Validation message | Not Executed | Not Run |
 | TC06 | Both Fields Empty | Leave both fields blank | Blank | Validation message | Not Executed | Not Run |
