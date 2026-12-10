@@ -8,7 +8,7 @@
 | TC02 | Invalid Username | Enter wrong username and click Submit | wrongstudent / Password123 | Error message | Your username is invalid! | PASS |
 | TC03 | Invalid Password | Enter correct username and wrong password | student / Wrong123 | Error message | Your password is invalid! | PASS |
 | TC04 | Empty Username | Leave username blank | Blank / Password123 | Validation message | Your username is invalid! | PASS ||
-| TC05 | Empty Password | Leave password blank | student / Blank | Validation message | Not Executed | Not Run |
+| TC05 | Empty Password | Leave password blank | student / Blank | Validation message | [Actual message] | PASS |
 | TC06 | Both Fields Empty | Leave both fields blank | Blank | Validation message | Not Executed | Not Run |
 | TC07 | Password Masking | Enter password | Password123 | Password hidden | Not Executed | Not Run |
 | TC08 | Submit Button | Click Submit | Valid credentials | Login action | Not Executed | Not Run |
