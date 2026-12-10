@@ -1,4 +1,4 @@
-
+| TC02 | Invalid Username | Enter wrong username and click Submit | wrongstudent / Password123 | Error message | Your username is invalid! | PASS |
 # TEST PLAN
 
 ## Project Name
