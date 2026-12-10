@@ -11,7 +11,7 @@
 | TC05 | Empty Password | Leave password blank | student / Blank | Validation message | [Actual message] | PASS |
 | TC06 | Both Fields Empty | Leave both fields blank | Blank | Validation message | [Actual message] | PASS |
 | TC07 | Password Masking | Enter password | Password123 | Password hidden | Password displayed as dots | PASS |
-| TC08 | Submit Button | Click Submit | Valid credentials | Login action | Not Executed | Not Run |
+| TC08 | Submit Button | Enter valid credentials and click Submit | student / Password123 | Login action | Redirected to successful login page | PASS |
 | TC09 | Invalid Credentials | Enter incorrect credentials | abc / xyz | Login should fail | Not Executed | Not Run |
 | TC10 | Successful Login | Verify successful login message | student / Password123 | Success message displayed | Not Executed | Not Run |
 
