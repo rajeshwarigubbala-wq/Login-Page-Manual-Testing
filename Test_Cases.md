@@ -13,8 +13,7 @@
 | TC07 | Password Masking | Enter password | Password123 | Password hidden | Password displayed as dots | PASS |
 | TC08 | Submit Button | Enter valid credentials and click Submit | student / Password123 | Login action | Redirected to successful login page | PASS |
 | TC09 | Invalid Credentials | Enter incorrect credentials and click Submit | abc / xyz | Login should fail | [Actual error message] | PASS |
-| TC10 | Successful Login | Verify successful login message | student / Password123 | Success message displayed | Not Executed | Not Run |
-
+| TC10 | Successful Login | Enter valid credentials and verify successful login | student / Password123 | Success message displayed | Congratulations student. You successfully logged in! | PASS |
 ## Test Execution Summary
 
 - Total Test Cases: 10
